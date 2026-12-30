@@ -4,7 +4,12 @@
   "en": "",
   "course": "Postdoctoral Researcher",
   "email": "",
-  "topics": [],
+  "topics": [
+   "Organic Material Synthesis",
+   "Tandem Perovskite Solar Cells",
+   "Large-Area Perovskite Solar Modules",
+   "AI-driven Materials Design"
+  ],
   "photo": "assets/img/people/m15.webp"
  },
  {
