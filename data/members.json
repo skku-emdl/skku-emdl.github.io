@@ -1,15 +1,11 @@
 [
  {
-  "ko": "남성식",
-  "en": "Seongsik Nam",
+  "ko": "김동환",
+  "en": "",
   "course": "Postdoctoral Researcher",
-  "email": "kei97205@skku.edu",
-  "topics": [
-   "Metal Oxide Synthesis",
-   "Large Area Perovskite Solar Modules",
-   "Perovskite Solar Cells-Energy Storage Hybrid System"
-  ],
-  "photo": "assets/img/people/m00.webp"
+  "email": "",
+  "topics": [],
+  "photo": "assets/img/people/m15.webp"
  },
  {
   "ko": "고산산",
